@@ -1,0 +1,30 @@
+.navbar {
+    background: #007bff;
+    color: white;
+    padding: 1rem;
+    display: flex;
+    gap: 1rem;
+  }
+  .card {
+    padding: 20px;
+    margin: 10px;
+    border-radius: 10px;
+    width: 200px;
+    color: white;
+  }
+  .cpu { background: #ff6384; }
+  .memory { background: #36a2eb; }
+  .cards {
+    display: flex;
+    gap: 20px;
+  }
+  table {
+    width: 100%;
+    margin-top: 1rem;
+    border-collapse: collapse;
+  }
+  th, td {
+    padding: 0.5rem;
+    border: 1px solid #ccc;
+  }
+  
